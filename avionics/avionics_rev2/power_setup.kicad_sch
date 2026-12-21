@@ -10191,7 +10191,7 @@
 		)
 		(uuid "42f765f7-69bb-4d1b-9aad-ba6690d0b5c6")
 	)
-	(text "TODO:\nAdd fuses to Pyro power channel\nAdd fuses to Logic power channel\nFigure out max capacitance calculations for USB"
+	(text "TODO:\nAdd fuses to Load power channel\nAdd fuses to Logic power channel\nFigure out max capacitance calculations for USB"
 		(exclude_from_sim no)
 		(at 262.89 214.122 0)
 		(effects
@@ -10236,7 +10236,7 @@
 		)
 		(uuid "6084f944-f66c-474f-9ff3-d4d266c5545d")
 	)
-	(text "Pyro Battery Power MUX"
+	(text "Load Battery Power MUX"
 		(exclude_from_sim no)
 		(at 36.322 105.918 0)
 		(effects
@@ -10258,7 +10258,7 @@
 		)
 		(uuid "67d0550a-b746-477f-accd-6addecbd6162")
 	)
-	(text "U6 Is used as a pyro battery undervoltage protection.\nWhen pyro batt falls below ~3.4v, U6 pulls OV1 HIGH,\ncausing IN1 to become an invalid source."
+	(text "U6 Is used as a load battery undervoltage protection.\nWhen load batt falls below ~3.4v, U6 pulls OV1 HIGH,\ncausing IN1 to become an invalid source."
 		(exclude_from_sim no)
 		(at 189.484 197.612 0)
 		(effects
@@ -10336,7 +10336,7 @@
 		)
 		(uuid "b80df334-16b7-4eb5-b98c-c6f0776743ed")
 	)
-	(text "Main battery\nCan supply pyro rail if pyro battery absent"
+	(text "Main battery\nCan supply load rail if load battery absent"
 		(exclude_from_sim no)
 		(at 47.244 115.062 0)
 		(effects
@@ -13858,7 +13858,7 @@
 		)
 		(uuid "fee2cc39-7f98-4200-b8e2-7545951fdf1a")
 	)
-	(global_label "ADC_PYRO_POWER"
+	(global_label "ADC_LOAD_POWER"
 		(shape output)
 		(at 382.27 153.67 0)
 		(effects
@@ -13992,7 +13992,7 @@
 			)
 		)
 	)
-	(global_label "PYRO_POWER_SENS"
+	(global_label "LOAD_POWER_SENS"
 		(shape output)
 		(at 232.41 135.89 0)
 		(fields_autoplaced yes)
@@ -14174,7 +14174,7 @@
 			)
 		)
 	)
-	(global_label "PYRO_SEL_IN2"
+	(global_label "LOAD_SEL_IN2"
 		(shape input)
 		(at 80.01 176.53 180)
 		(fields_autoplaced yes)
@@ -14358,7 +14358,7 @@
 			)
 		)
 	)
-	(global_label "PYRO_PMUX_ST"
+	(global_label "LOAD_PMUX_ST"
 		(shape output)
 		(at 181.61 158.75 0)
 		(fields_autoplaced yes)
@@ -14382,7 +14382,7 @@
 			)
 		)
 	)
-	(global_label "VIN_PYRO_BATT"
+	(global_label "VIN_LOAD_BATT"
 		(shape input)
 		(at 41.91 124.46 180)
 		(fields_autoplaced yes)
@@ -14428,7 +14428,7 @@
 			)
 		)
 	)
-	(global_label "VIN_PYRO_BATT"
+	(global_label "VIN_LOAD_BATT"
 		(shape input)
 		(at 64.77 71.12 0)
 		(fields_autoplaced yes)
@@ -14544,7 +14544,7 @@
 			)
 		)
 	)
-	(global_label "PYRO_POWER_SENS"
+	(global_label "LOAD_POWER_SENS"
 		(shape input)
 		(at 280.67 153.67 180)
 		(effects
@@ -14566,7 +14566,7 @@
 			)
 		)
 	)
-	(global_label "PYRO_POWER"
+	(global_label "LOAD_POWER"
 		(shape output)
 		(at 232.41 125.73 0)
 		(fields_autoplaced yes)

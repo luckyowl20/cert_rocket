@@ -6075,7 +6075,7 @@
 		)
 		(uuid "78fb8c2f-12ce-42dc-9f44-a6df5371ff55")
 	)
-	(text "MCU DESIGN NOTES\nSTDC14 + external ST-Link, 64 MiB flash, 16 MHz HSE; current sensing deferred.\nVDDA / VREF+ caps are downstream of 0603 beads. Disable VREFBUF.\nC11: 47u nominal / 10 V / 20% / X5R / 1206; not power-loss hold-up.\nFlash boot: configure nSWBOOT0/nBOOT0; retain NRST on PG10.\nDisable UCPD dead-battery behavior before PB6 status LED operation.\nPC0..3: protected pyro ADCs; PB1: protected VIN_LOGIC ADC via U7 CH4.\nSENSE_EN defaults low via R44. Wait >=5 ms after enabling, use long sample time.\nPB5 AF2: ~4 kHz buzzer PWM; R56 discharges the piezo, R55 holds driver off.\nGPIO high lights existing D1 via R5 on power_setup. PA9/10 and PB4 are spare.\nValidate oscillator startup/drive, ADC settling, recording throughput and PCB layout.\nTODO text is retained as requested; firmware and bench verification remain."
+	(text "MCU DESIGN NOTES\nSTDC14 + external ST-Link, 64 MiB flash, 16 MHz HSE; current sensing deferred.\nVDDA / VREF+ caps are downstream of 0603 beads. Disable VREFBUF.\nC11: 47u nominal / 10 V / 20% / X5R / 1206; not power-loss hold-up.\nFlash boot: configure nSWBOOT0/nBOOT0; retain NRST on PG10.\nDisable UCPD dead-battery behavior before PB6 status LED operation.\nPC0..3: protected load ADCs; PB1: protected VIN_LOGIC ADC via U7 CH4.\nSENSE_EN defaults low via R44. Wait >=5 ms after enabling, use long sample time.\nPB5 AF2: ~4 kHz buzzer PWM; R56 discharges the piezo, R55 holds driver off.\nGPIO high lights existing D1 via R5 on power_setup. PA9/10 and PB4 are spare.\nValidate oscillator startup/drive, ADC settling, recording throughput and PCB layout.\nTODO text is retained as requested; firmware and bench verification remain."
 		(exclude_from_sim no)
 		(at 207.772 194.818 0)
 		(effects
@@ -8903,7 +8903,7 @@
 			)
 		)
 	)
-	(global_label "PYRO_3_FIRE"
+	(global_label "LOAD_3_FIRE"
 		(shape output)
 		(at 33.02 85.09 180)
 		(effects
@@ -9079,7 +9079,7 @@
 			)
 		)
 	)
-	(global_label "ADC_PYRO_4"
+	(global_label "ADC_LOAD_4"
 		(shape input)
 		(at 81.28 72.39 180)
 		(effects
@@ -9123,7 +9123,7 @@
 			)
 		)
 	)
-	(global_label "PYRO_4_FIRE"
+	(global_label "LOAD_4_FIRE"
 		(shape output)
 		(at 33.02 87.63 180)
 		(effects
@@ -9211,7 +9211,7 @@
 			)
 		)
 	)
-	(global_label "ADC_PYRO_POWER"
+	(global_label "ADC_LOAD_POWER"
 		(shape input)
 		(at 125.73 44.45 0)
 		(effects
@@ -9233,7 +9233,7 @@
 			)
 		)
 	)
-	(global_label "ADC_PYRO_3"
+	(global_label "ADC_LOAD_3"
 		(shape input)
 		(at 81.28 69.85 180)
 		(effects
@@ -9299,7 +9299,7 @@
 			)
 		)
 	)
-	(global_label "PYRO_2_FIRE"
+	(global_label "LOAD_2_FIRE"
 		(shape output)
 		(at 33.02 82.55 180)
 		(effects
@@ -9365,7 +9365,7 @@
 			)
 		)
 	)
-	(global_label "PYRO_SEL_IN2"
+	(global_label "LOAD_SEL_IN2"
 		(shape output)
 		(at 125.73 102.87 0)
 		(effects
@@ -9409,7 +9409,7 @@
 			)
 		)
 	)
-	(global_label "PYRO_PMUX_ST"
+	(global_label "LOAD_PMUX_ST"
 		(shape input)
 		(at 81.28 102.87 180)
 		(effects
@@ -9431,7 +9431,7 @@
 			)
 		)
 	)
-	(global_label "PYRO_1_FIRE"
+	(global_label "LOAD_1_FIRE"
 		(shape output)
 		(at 33.02 80.01 180)
 		(effects
@@ -9475,7 +9475,7 @@
 			)
 		)
 	)
-	(global_label "ADC_PYRO_2"
+	(global_label "ADC_LOAD_2"
 		(shape input)
 		(at 81.28 67.31 180)
 		(effects
@@ -9563,7 +9563,7 @@
 			)
 		)
 	)
-	(global_label "ADC_PYRO_1"
+	(global_label "ADC_LOAD_1"
 		(shape input)
 		(at 81.28 64.77 180)
 		(effects

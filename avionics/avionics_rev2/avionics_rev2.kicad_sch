@@ -216,7 +216,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "ed6133c6-6f1b-42df-b4e6-53aba33da3e9")
-		(property "Sheetname" "pyro_channels"
+		(property "Sheetname" "load_channels"
 			(at 139.7 85.6484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -227,7 +227,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "pyro_channels.kicad_sch"
+		(property "Sheetfile" "load_channels.kicad_sch"
 			(at 139.7 98.3746 0)
 			(show_name no)
 			(do_not_autoplace no)
